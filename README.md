@@ -1,4 +1,4 @@
-🍽️ Food Ordering Platform Business Performance Analysis | Power BI
+🍽️ Food Delivery App Data Business Performance Analysis | Power BI
 
 📌 Project Overview
 
